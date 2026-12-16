@@ -83,3 +83,49 @@ were not implemented.
 ## Project Status
 
 Completed Successfully.
+## Project Screenshots
+
+### 1. VPC Network Architecture
+![VPC](screenshots/01-vpc.webp.png)
+
+### 2. EC2 Instances
+![EC2](screenshots/02-ec2.webp.png)
+
+### 3. Application Load Balancers
+![ALB](screenshots/03-load-balancers.webp.png)
+
+### 4. RDS MySQL Database
+![RDS](screenshots/04-rds.webp.png)
+
+### 5. Application Target Group
+![App Target Group](screenshots/05-app-target-group.png)
+
+### 6. Web Target Group
+![Web Target Group](screenshots/06-web-target-group.webp.png)
+
+### 7. Auto Scaling and Self-Healing
+Successfully tested scale-out, scale-in and automatic
+replacement of unhealthy EC2 instances.
+
+![Auto Scaling](screenshots/07-auto-scaling-self-healing.webp.png)
+
+### 8. CloudWatch Monitoring
+![CloudWatch](screenshots/08-cloudwatch.webp.png)
+
+### 9. SNS Email Notification
+![SNS](screenshots/09-sns.webp.png)
+
+### 10. Successful Application Deployment
+![Website](screenshots/10-website.png)
+
+## Project Status
+
+- Infrastructure deployment: Completed
+- Database connectivity: Verified
+- Auto Scaling: Successfully tested
+- Self-Healing: Successfully tested
+- Monitoring and notifications: Verified
+- AWS resource cleanup: Completed
+
+AWS resources were deleted after successful testing
+to avoid unnecessary cloud charges.
